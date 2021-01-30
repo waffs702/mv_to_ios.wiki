@@ -62,6 +62,8 @@
 
 7. mv_to_iosのXocdeプロジェクトを開く時は、`mv_to_ios.xcworkspace`(白いアイコン)を選択します。広告機能などが無いバージョンでは`mv_to_ios.xcodeproj`(青いアイコン)を選択します。
 
+    ![ss6](https://raw.githubusercontent.com/wiki/waffs702/mv_to_ios/images/ss6.jpg)
+
 8. Xcodeの画面上部メニューから、`Product` > `Build`をクリックしてビルドを実行します。
 
 9. 左側ツリーから、`mv_to_ios` をクリック、TARGETSの`mv_to_ios` をクリック、`Signing & Capabilities` をクリック、TeamがNoneとなっているので適切なDeveloper Accountを選択します。（Apple Developer Programへの登録が必要です。/iOSシミュレータで実行する場合はこの操作は不要です。）
