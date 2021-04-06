@@ -8,9 +8,9 @@
 
 ## 使い方
 
-1. [こちら](https://github.com/waffs702/mvz_plugins)から、以下のRPGツクールMZ向けのプラグインをダウンロードします。
+1. [こちら](https://github.com/waffs702/mvz_plugins)から、以下のRPGツクールMZ/MV向けのプラグインをダウンロードします。
     * [MVZxNativeCore.js](https://raw.githubusercontent.com/waffs702/mvz_plugins/main/MZxNativeCore.js)
-    * [MZxNativeShare.js](https://raw.githubusercontent.com/waffs702/mvz_plugins/main/MZxNativeShare.js)
+    * RPGツクールMZの場合は、[MZxNativeShare.js](https://raw.githubusercontent.com/waffs702/mvz_plugins/main/MZxNativeShare.js)
     * RPGツクールMVの場合は、[MVxNativeShare.js](https://raw.githubusercontent.com/waffs702/mvz_plugins/main/MVxNativeShare.js)
 
 2. MVZxNativeCore.js,MZxNativeShare.jsの順番でRPGツクール上にプラグインを登録します。
@@ -46,6 +46,6 @@
       | Y | シェアするテキストの変数番号 | SNSへシェアするテキストが格納された変数番号を指定します。 |
 
       ```
-      例.  MZxNativeShare 1 105
+      例.  MVxNativeShare 1 105
       ゲーム中のスクリーンショット撮影し、シェアするテキストは105番の変数に格納されている文字列を使用します。
       ```
