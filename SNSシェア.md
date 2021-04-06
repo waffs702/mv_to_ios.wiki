@@ -11,7 +11,7 @@
 1. [こちら](https://github.com/waffs702/mvz_plugins)から、以下のRPGツクールMZ向けのプラグインをダウンロードします。
     * [MVZxNativeCore.js](https://raw.githubusercontent.com/waffs702/mvz_plugins/main/MZxNativeCore.js)
     * [MZxNativeShare.js](https://raw.githubusercontent.com/waffs702/mvz_plugins/main/MZxNativeShare.js)
-    * RPGツクールMVでは動作しません。
+    * RPGツクールMVの場合は、[MVxNativeShare.js](https://raw.githubusercontent.com/waffs702/mvz_plugins/main/MVxNativeShare.js)
 
 2. MVZxNativeCore.js,MZxNativeShare.jsの順番でRPGツクール上にプラグインを登録します。
     > `MVZxNativeCore.js`のプラグインパラメータの `デプロイ環境`について、
@@ -39,3 +39,13 @@
 
     * このプラグインコマンドが実行されると、SNSシェアのUIが表示されます。
 
+    * RPGツクールMVの場合はプラグインコマンドで`MVxNativeShare X Y`を呼び出します。
+      |  | 引数名 | 説明 |
+      |--------|--------|--------|
+      | X | スクリーンショット撮影 | 1または0を指定します。1を指定するとスクリーンショット撮影します。0を指定するとスクリーンショットは撮影しません。 |
+      | Y | シェアするテキストの変数番号 | SNSへシェアするテキストが格納された変数番号を指定します。 |
+
+      ```
+      例.  MZxNativeShare 1 105
+      ゲーム中のスクリーンショット撮影し、シェアするテキストは105番の変数に格納されている文字列を使用します。
+      ```
